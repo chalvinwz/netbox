@@ -1,0 +1,2 @@
+netbox-bgp==0.16.0
+netbox-qrcode==0.0.18
